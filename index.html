@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>iChat Pro | Real-Time Chat</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="background-blur"></div>
+
+    <div class="chat-wrapper">
+
+        
+
+        <header class="navbar">
+
+            <div class="brand">
+
+                <img src="chat.png" class="logo" alt="iChat Logo">
+
+                <div class="brand-info">
+
+                    <h2>iChat Pro</h2>
+
+                    <p class="status">
+                        <span class="dot"></span>
+                        <span id="connection-status">Connected</span>
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="user-count">
+                👥 <span id="online-count">1</span> Online
+            </div>
+
+        </header>
+
+        
+
+        <main class="container" id="message-container">
+
+            <!-- Messages will appear here -->
+
+        </main>
+
+        <footer class="chat-footer">
+
+            <form id="send-container">
+
+                <input
+                    type="text"
+                    id="messageInp"
+                    placeholder=" Type your message..."
+                    autocomplete="off"
+                    spellcheck="false"
+                    required>
+
+                <button
+                    type="submit"
+                    class="btn"
+                    aria-label="Send Message">
+
+                    ➤
+
+                </button>
+
+            </form>
+
+        </footer>
+
+    </div>
+
+    <!-- Socket.IO -->
+    <script src="http://localhost:8000/socket.io/socket.io.js"></script>
+
+    <!-- Client JS -->
+    <script src="js/client.js"></script>
+
+</body>
+
+</html>
